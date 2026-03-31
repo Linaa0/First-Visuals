@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: wheat;
+    font-size: 18px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 30px;
+}
+header{
+    padding: 20px 40px;
+    background-color: blanchedalmond;
+    align-items: center;
+}
+header h1{
+    justify-self: end;
+    grid-column: span 6;
+    color: rgb(102, 101, 101);
+}
+header nav{
+    grid-column: span 6;
+    justify-self: right;
+}
+header nav a{
+    color: gray;
+    margin-left: 10px;
+    text-decoration: none;
+    transition: all 0.3s ;
+}
+header nav a:hover{
+    padding-bottom: 6px;
+    border-bottom: 2px solid black;
+    color: black;
+}
+main{
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 20px;
+}
+main img{
+    grid-column: span 4;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+main img:hover{
+    transform: scale(1.05);
+}
+main .welcome{
+    grid-column: 6 / span 6;
+    line-height: 1.8em;
+    align-self: center;
+}
+main>h2{
+    grid-column: span 12;
+    text-align: center;
+    padding-top: 20px;
+}
+main .card{
+    line-height: 1.5em;
+    grid-column: span 4;
+    background-color: blanchedalmond;
+    padding: 10px 20px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+main .card:hover{
+   transform: translateY(-3px);
+   box-shadow: 5px 5px 3px rgba(0,0,0,0.5);
+}
+@media screen and (max-width:960px){
+    main img{
+        grid-column: 4/ span 10; 
+    }
+    main .welcome{
+         grid-column: 3/ span 8;
+         text-align: center;
+    }
+    main .card{
+        grid-column: 3/ span 8;
+    }
+}

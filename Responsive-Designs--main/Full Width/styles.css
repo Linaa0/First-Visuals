@@ -1,0 +1,114 @@
+body{
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+main{
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    min-height: 100%;
+}
+.panel{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.panel.welcome{
+    background: #234C6A;
+    padding: 30px 60px;
+    grid-auto-rows: 1fr;
+}
+.panel.welcome nav a{
+    color: #D2C1B6;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.panel.welcome p{
+    color: #D2C1B6;
+    max-width: 540px;
+    line-height: 2em;
+}
+.panel.welcome h1{
+    color: #152631;
+    font-weight: bolder;
+    font-size: 2.2em;
+}
+.panel.welcome h1:hover{
+    border-bottom: 3px solid #D2C1B6;
+    width: 260px;
+    padding-bottom: 10px;
+}
+.panel.welcome footer{
+    align-self: end;
+}
+.panel.about{
+    grid-template-rows: 3fr 1fr;
+    overflow: hidden;
+    min-width: 100%;
+    min-height: 100%;
+    background-color: #456882;
+    place-items: center;
+}
+.panel.about img{
+    overflow: hidden;
+    height: 90%;
+    width: 90%;
+    border-radius: 15px;
+    border: 10px solid #152631;
+}
+.text{
+    margin-left: 20px;
+    color: #D2C1B6;
+    line-height: 2em;
+}
+.panel.photos{
+    grid-template-rows: 1fr 3fr;
+    overflow: hidden;
+    background: #234C6A;
+}
+.panel.photos img{
+    min-width: 100%;
+    min-height: 100%;
+}
+a:hover{
+    border-bottom: 3px solid #152631;
+    padding-bottom: 8px;
+}
+h2{
+    color: #152631;
+}
+@media screen and (max-width:1400px){
+    main{
+        grid-template-columns: 1fr 1fr;
+    }
+    .panel.photos{
+         grid-column: span 2;
+         grid-template-columns: 1fr 1fr;
+         grid-template-rows: 1fr;
+    }
+}
+@media screen and (max-width:960px){
+    main{
+        grid-template-columns: 100%;
+        grid-template-rows: 600px 600px 600px;
+    }
+    .panel.about{
+        grid-row: 2;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+    }
+    .panel img{
+        width: 100%;
+    }
+}
+@media screen and (max-width:680px){
+    main{
+        grid-template-rows: 700px 700px 700px;
+    }
+    .panel.photos, .panel.about{
+        grid-template-rows: 1fr 1fr;
+        grid-template-columns: 1fr;
+        grid-column: span 1;
+    }
+    .panel.about img{
+    height: 480px;
+    }
+}
